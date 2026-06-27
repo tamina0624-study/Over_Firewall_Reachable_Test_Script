@@ -1,0 +1,22 @@
+{
+  "defaults": {
+    "max_ttl": 20,
+    "timeout": 3.0,
+    "retries": 3,
+    "rescue_retries": 4,
+    "rescue_timeout_multiplier": 2.0
+  },
+  "targets": [
+    {
+      "name": "Target SSH",
+      "ip": "57.180.197.160",
+      "port": 22
+    },
+    {
+      "name": "Target HTTPS",
+      "ip": "57.180.197.160",
+      "port": 443,
+      "retries": 5
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Target A",
+  "ip": "57.180.197.160",
+  "port": 22,
+  "max_ttl": 20,
+  "timeout": 3.0,
+  "retries": 3,
+  "rescue_retries": 4,
+  "rescue_timeout_multiplier": 2.0
+}
